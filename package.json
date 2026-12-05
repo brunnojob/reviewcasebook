@@ -1,0 +1,14 @@
+{
+  "name": "reviewcasebook",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node src/validate.mjs",
+    "check:remote": "node src/validate.mjs --remote",
+    "build": "node src/build.mjs",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=22" },
+  "license": "MIT"
+}

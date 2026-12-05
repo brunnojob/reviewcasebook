@@ -1,0 +1,14 @@
+{
+  "id": "checkout-2414",
+  "repository": "actions/checkout",
+  "number": 2414,
+  "title": "Merge SHA parsing and SHA-256 compatibility",
+  "category": "ci",
+  "reportedBehavior": "The PR expands parsing for merge commit SHAs and adds tests for SHA-256-sized values.",
+  "reviewQuestion": "Do the parser and input tests accept the intended SHA lengths without accepting malformed merge references?",
+  "changedFiles": [
+    "src/ref-helper.ts",
+    "src/input-helper.ts",
+    "__test__/ref-helper.test.ts"
+  ]
+}

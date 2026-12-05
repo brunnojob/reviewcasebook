@@ -1,0 +1,13 @@
+{
+  "id": "kubernetes-141100",
+  "repository": "kubernetes/kubernetes",
+  "number": 141100,
+  "title": "Wrong memory value in resize validation message",
+  "category": "behavior",
+  "reportedBehavior": "The PR corrects a per-container memory resize error message that reported a pod-level usage value.",
+  "reviewQuestion": "Does the error identify the container-level measurement, and does the test distinguish it from pod usage?",
+  "changedFiles": [
+    "pkg/kubelet/kuberuntime/kuberuntime_manager.go",
+    "pkg/kubelet/kuberuntime/kuberuntime_manager_test.go"
+  ]
+}

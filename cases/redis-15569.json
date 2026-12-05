@@ -1,0 +1,13 @@
+{
+  "id": "redis-15569",
+  "repository": "redis/redis",
+  "number": 15569,
+  "title": "Stream deletion reference changes not propagated",
+  "category": "data",
+  "reportedBehavior": "The PR reports that XDELEX DELREF could remove dangling PEL references without propagating that change to replicas or AOF.",
+  "reviewQuestion": "Does the fix propagate only actual changes while keeping no-op and reply behavior consistent?",
+  "changedFiles": [
+    "src/t_stream.c",
+    "tests/unit/type/stream.tcl"
+  ]
+}

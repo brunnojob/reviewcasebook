@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Public pull requests with focused, source-linked review questions.">
+  <title>Review Casebook · Learn from real pull requests</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#cases">Skip to cases</a>
+  <header class="wrap">
+    <nav aria-label="Main navigation"><strong>Review Casebook</strong><a href="https://github.com/brunnojob/reviewcasebook">Contribute a case ↗</a></nav>
+    <div class="intro">
+      <p class="eyebrow">A collaborative review practice collection</p>
+      <h1>What would you check in this pull request?</h1>
+      <p>Real, merged PRs from open-source projects. Read the author’s reported behavior, inspect the diff, and compare your review question with the case. No generated fixes or claimed test results.</p>
+    </div>
+  </header>
+  <main id="cases" class="wrap">
+    <div class="toolbar">
+      <label for="search">Search cases</label>
+      <input id="search" type="search" placeholder="Repository, behavior, question…" autocomplete="off">
+      <label for="category">Category</label>
+      <select id="category"><option value="all">All categories</option><option value="behavior">Behavior</option><option value="ci">CI</option><option value="data">Data</option><option value="security">Security</option><option value="tests">Tests</option></select>
+    </div>
+    <p id="status" role="status" aria-live="polite">Loading cases…</p>
+    <div id="results" class="grid"></div>
+  </main>
+  <footer class="wrap">The PR authors own their work. This catalog links to original GitHub sources and adds independent review prompts; it does not copy their patches.</footer>
+</body>
+</html>

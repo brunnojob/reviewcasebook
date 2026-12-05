@@ -1,0 +1,13 @@
+{
+  "id": "ruff-14699",
+  "repository": "astral-sh/ruff",
+  "number": 14699,
+  "title": "Parametrize autofix changes only half the shape",
+  "category": "tests",
+  "reportedBehavior": "The PR adjusts PT006 autofix when both argnames and argvalues use single-element tuples or lists.",
+  "reviewQuestion": "Do fixture and snapshot cases show that the autofix preserves the meaning of each parametrized argument?",
+  "changedFiles": [
+    "crates/ruff_linter/src/rules/flake8_pytest_style/rules/parametrize.rs",
+    "crates/ruff_linter/resources/test/fixtures/flake8_pytest_style/PT006.py"
+  ]
+}

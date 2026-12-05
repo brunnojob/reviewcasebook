@@ -1,0 +1,13 @@
+{
+  "id": "axios-11239",
+  "repository": "axios/axios",
+  "number": 11239,
+  "title": "Source streams left open after size-limit errors",
+  "category": "behavior",
+  "reportedBehavior": "The PR reports that streamed Fetch uploads or downloads could leave their source body open after a size-limit rejection.",
+  "reviewQuestion": "Do upload and download tests show source stream cleanup on both maxBodyLength and maxContentLength failures?",
+  "changedFiles": [
+    "lib/helpers/trackStream.js",
+    "tests/unit/adapters/fetchStreamCleanup.test.js"
+  ]
+}

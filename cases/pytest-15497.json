@@ -1,0 +1,13 @@
+{
+  "id": "pytest-15497",
+  "repository": "pytest-dev/pytest",
+  "number": 15497,
+  "title": "Shared temporary directory across nested test runs",
+  "category": "tests",
+  "reportedBehavior": "The PR reports that nested pytester runs reused a shared basetemp, so later runs could erase artifacts from earlier tests.",
+  "reviewQuestion": "Does the new per-test basetemp avoid cross-test deletion while preserving an explicit --basetemp option?",
+  "changedFiles": [
+    "src/_pytest/pytester.py",
+    "testing/test_pytester.py"
+  ]
+}

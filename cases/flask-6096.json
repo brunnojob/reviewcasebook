@@ -1,0 +1,15 @@
+{
+  "id": "flask-6096",
+  "repository": "pallets/flask",
+  "number": 6096,
+  "title": "IPv6 addresses parsed at the wrong colon",
+  "category": "behavior",
+  "reportedBehavior": "The PR replaces parsing based on the first colon for IPv6 addresses used by the server and test client.",
+  "reviewQuestion": "Do the tests cover both server startup and session handling when a bracketed IPv6 address includes a port?",
+  "changedFiles": [
+    "src/flask/app.py",
+    "src/flask/testing.py",
+    "tests/test_basic.py",
+    "tests/test_testing.py"
+  ]
+}

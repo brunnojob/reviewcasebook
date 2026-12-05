@@ -1,0 +1,13 @@
+{
+  "id": "vite-24020",
+  "repository": "vitejs/vite",
+  "number": 24020,
+  "title": "Server resources after a failed startup",
+  "category": "behavior",
+  "reportedBehavior": "The PR closes the server when configureServer or buildStart throws during startup.",
+  "reviewQuestion": "When a startup hook throws, are close hooks called and are resources released without masking the original error?",
+  "changedFiles": [
+    "packages/vite/src/node/server/index.ts",
+    "packages/vite/src/node/__tests__/plugins/hooks.spec.ts"
+  ]
+}

@@ -1,0 +1,18 @@
+name: Suggest a case
+description: Suggest a public merged PR to add to the collection
+title: 'Case: '
+body:
+  - type: input
+    id: pr
+    attributes:
+      label: Original pull request
+      placeholder: https://github.com/owner/repo/pull/123
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: What should a reviewer check?
+      description: Point to a behavior and a changed file or test. Avoid claiming a cause without evidence.
+    validations:
+      required: true

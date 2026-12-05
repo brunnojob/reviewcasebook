@@ -1,0 +1,13 @@
+{
+  "id": "vitest-11621",
+  "repository": "vitest-dev/vitest",
+  "number": 11621,
+  "title": "Setup files lost during changed-test selection",
+  "category": "tests",
+  "reportedBehavior": "The PR describes setup files not being invalidated by the module graph when tests run with --changed and isolate: false.",
+  "reviewQuestion": "How does the change preserve the module URL that workers import, and which regression test would fail without it?",
+  "changedFiles": [
+    "packages/vitest/src/node/environments/transformService.ts",
+    "test/e2e/test/caching.test.ts"
+  ]
+}

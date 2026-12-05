@@ -1,0 +1,13 @@
+{
+  "id": "express-7459",
+  "repository": "expressjs/express",
+  "number": 7459,
+  "title": "ETag behavior with Transfer-Encoding",
+  "category": "behavior",
+  "reportedBehavior": "The PR restores automatic ETag generation when res.send is used with an existing Transfer-Encoding header.",
+  "reviewQuestion": "Can res.send retain ETag generation without adding a conflicting Content-Length header?",
+  "changedFiles": [
+    "lib/response.js",
+    "test/res.send.js"
+  ]
+}
