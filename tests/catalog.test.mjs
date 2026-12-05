@@ -6,10 +6,10 @@ import { loadCatalog, validateCase, pullUrl } from '../src/catalog.mjs';
 
 const directory = resolve(fileURLToPath(new URL('../cases/', import.meta.url)));
 
-test('starter cases cover ten independent merged PRs', async () => {
+test('catalog retains at least ten independent starter repositories', async () => {
   const cases = await loadCatalog(directory);
-  assert.equal(cases.length, 10);
-  assert.equal(new Set(cases.map((item) => item.repository)).size, 10);
+  assert.ok(cases.length >= 10);
+  assert.ok(new Set(cases.map((item) => item.repository)).size >= 10);
   for (const item of cases) assert.match(pullUrl(item), /^https:\/\/github\.com\/[^/]+\/[^/]+\/pull\/\d+$/);
 });
 
